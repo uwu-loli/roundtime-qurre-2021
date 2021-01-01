@@ -1,0 +1,6 @@
+{
+  "name": "roundtime-qurre-2021",
+  "framework": "qurre",
+  "year": "2021",
+  "description": "Отображение и управление временем раунда"
+}
